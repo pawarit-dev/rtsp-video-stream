@@ -1,0 +1,4 @@
+.vscode/
+videos/*
+!videos/.gitkeep
+mediamtx.exe

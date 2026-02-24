@@ -1,0 +1,10 @@
+hls:
+  enabled: false
+paths:
+  testvid_1:
+    source: rtp://127.0.0.1:5000
+rtmp:
+  enabled: false
+rtsp:
+  enabled: true
+  port: 8554
